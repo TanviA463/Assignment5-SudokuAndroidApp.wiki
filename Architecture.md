@@ -6,5 +6,5 @@
 3. Class diagram:
 4. Possible new features:
 > 1. More levels of difficulty.
-> 2. Connection to an online (and bigger) bank of puzzles.
+> 2. Connection to an online bank of puzzles.
 > 3. Ability to take notes (which square can be which number).
