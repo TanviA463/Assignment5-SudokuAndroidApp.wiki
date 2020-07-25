@@ -6,4 +6,3 @@ Welcome to the SudokuNew wiki!
 4. User can attempt and fail to replace a puzzle number.
 5. User can press "Check" button to verify their solution.
 6. User can re-enter numbers and check again until they have the correct solution.
-7. User can press "New" and be given a new puzzle to solve.
