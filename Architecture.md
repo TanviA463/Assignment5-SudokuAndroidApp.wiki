@@ -1,5 +1,6 @@
 1. No patterns or frameworks were used.
-2. app-debug.apk file can be found under app\build\outputs\apk\debug.
+2. Important aspects:
+> * app-debug.apk file can be found under app\build\outputs\apk\debug.
 > * .java files can be found under app\src\main\java\com\example\sudoku.
 > * .xml files can be found under app\src\main\res\layout.
 3. Class diagram:
